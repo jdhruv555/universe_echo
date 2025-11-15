@@ -3,6 +3,12 @@
 
 "Embark on a cosmic symphony, where the universe speaks through sound."
 
+## Watch the Demo Video
+
+[![Universe Echo Demo](https://img.shields.io/badge/▶-Watch%20Demo%20Video-blue)](cosmicsounds/static/UniverseEcho.mov)
+
+**Click the badge above or [watch the video here](cosmicsounds/static/UniverseEcho.mov)**
+
 I am taking you on an auditory journey through the wonders of space. Imagine watching Space Sonification fly-through videos and not only seeing the stunning visuals but also hearing the cosmos come alive. We're using cutting-edge techniques to transform these videos into immersive soundscapes, where each pixel's properties like color and brightness are translated into unique sound qualities. It's a fusion of science and art, turning the mysteries of the universe into an accessible and captivating experience for everyone.
 
 This README provides essential information to get you started with the project.
